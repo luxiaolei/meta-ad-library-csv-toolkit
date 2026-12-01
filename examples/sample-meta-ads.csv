@@ -1,0 +1,4 @@
+ad_id,advertiser,status,cta_text,ad_copy,landing_url
+901001,Acme Skincare,Active,Shop Now,"22% Vitamin C serum for sensitive skin — free shipping today.","https://l.facebook.com/l.php?u=https%3A%2F%2Facmeskincare.com%2Fproducts%2Fserum%3Futm_source%3Dfb%26fbclid%3DIwAR123&h=AT0abc"
+901002,Acme Skincare,Active,Shop Now,"22% Vitamin C serum for sensitive skin — free shipping today.","https://l.facebook.com/l.php?u=https%3A%2F%2Facmeskincare.com%2Fproducts%2Fserum%3Futm_campaign%3Dretarget&h=AT0def"
+901003,Nordic Sleep Co,Active,Learn More,"Mulberry silk pillowcase 22 momme tested by dermatologists.","https://nordicsleep.example.com/collections/silk?fbclid=XYZ789&utm_medium=paid_social"
