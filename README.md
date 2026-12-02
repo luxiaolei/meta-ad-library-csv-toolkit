@@ -1,5 +1,7 @@
 # Meta Ad Library CSV Toolkit (Offline Redirect Unwrapper & Dedup CLI)
 
+Don't want CLI setup? 1-click install on Chrome Web Store (first **20 ads free every sweep**, zero FB cookies): **[AdScope on Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf)** | **[Features & Pricing ($0 Free / $29 LTD)](https://tools.intellifin.org/adscope)**
+
 Test on the included Meta Ad Library CSV sample in 15 seconds (100% offline, zero dependencies):
 ```bash
 git clone https://github.com/luxiaolei/meta-ad-library-csv-toolkit && cd meta-ad-library-csv-toolkit && node scripts/unwrap-ad-csv.mjs --file ./examples/sample-meta-ads.csv
@@ -8,10 +10,8 @@ git clone https://github.com/luxiaolei/meta-ad-library-csv-toolkit && cd meta-ad
 | Tool | Capture Source | Export Ceiling & Media | Price |
 |---|---|---|---|
 | **Meta Ad Library CLI (This Repo)** | Existing exported CSV files | Redirect unwrap, UTM strip, copy dedup | **Free (`MIT`)** |
-| **AdScope Chrome Extension** | Live `facebook.com/ads/library/*` DOM | Free 20-row CSV/JSON + Pro unlimited + batch MP4/IMG | **Free / `$29` one-time LTD** |
+| **[AdScope Chrome Extension](https://tools.intellifin.org/adscope)** | Live `facebook.com/ads/library/*` DOM | Free 20-row CSV/JSON + Pro unlimited + batch MP4/IMG | **Free / `$29` one-time LTD** |
 | Legacy Ad Spy Suites | Hosted SaaS accounts | Ongoing monthly billing lock-in | `$49-$99/mo` |
-
-> **1-Click Chrome Web Store Install**: [AdScope: Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf) | [Feature & LTD Details](https://money-scout-cws-license.ab-claudecodegate.workers.dev/adscope)
 
 ## Usage (100% Offline CLI)
 
