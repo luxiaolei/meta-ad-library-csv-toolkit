@@ -1,14 +1,17 @@
-# Meta Ad Library CSV Toolkit (Offline Landing-URL Unwrapper & Ad Copy Dedup)
+# Meta Ad Library CSV Toolkit (Offline Redirect Unwrapper & Dedup CLI)
 
-> Offline zero-dependency Node.js CLI for cleaning Meta Ad Library CSV exports (`l.facebook.com/l.php` unwrapping, `fbclid` / `utm_*` stripping, landing domain aggregation, and duplicate copy detection).
+Test on the included Meta Ad Library CSV sample in 15 seconds (100% offline, zero dependencies):
+```bash
+git clone https://github.com/luxiaolei/meta-ad-library-csv-toolkit && cd meta-ad-library-csv-toolkit && node scripts/unwrap-ad-csv.mjs --file ./examples/sample-meta-ads.csv
+```
 
-## Need Clean Exports Directly From Meta Ad Library Without `$49–$99/mo` Spy SaaS?
+| Tool | Capture Source | Export Ceiling & Media | Price |
+|---|---|---|---|
+| **Meta Ad Library CLI (This Repo)** | Existing exported CSV files | Redirect unwrap, UTM strip, copy dedup | **Free (`MIT`)** |
+| **AdScope Chrome Extension** | Live `facebook.com/ads/library/*` DOM | Free 20-row CSV/JSON + Pro unlimited + batch MP4/IMG | **Free / `$29` one-time LTD** |
+| Legacy Ad Spy Suites | Hosted SaaS accounts | Ongoing monthly billing lock-in | `$49-$99/mo` |
 
-Install **[AdScope — Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/adscope-%E2%80%94-meta-ad-library/jmigcgdcpoghgkbokfelloifipklndbf)** (verified & published on Chrome Web Store):
-- Extracts ads straight from `facebook.com/ads/library/*` into CSV & JSON
-- Automatically unwraps destination landing URLs & enables 1-click ad image/video downloads
-- Free 20-row export on Chrome Web Store · Optional **$29 one-time Lifetime License** (no monthly subscription!)
-- Details & Comparison vs `$49–$99/mo` suites: https://money-scout-cws-license.ab-claudecodegate.workers.dev/adscope
+> **1-Click Chrome Web Store Install**: [AdScope: Meta Ad Library CSV & Media Exporter](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf) | [Feature & LTD Details](https://money-scout-cws-license.ab-claudecodegate.workers.dev/adscope)
 
 ## Usage (100% Offline CLI)
 
