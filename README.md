@@ -14,7 +14,7 @@ git clone https://github.com/luxiaolei/meta-ad-library-csv-toolkit && cd meta-ad
 | Tool | Capture Source | Export Ceiling & Media | Price |
 |---|---|---|---|
 | **Meta Ad Library CLI (This Repo)** | Existing exported CSV files | Redirect unwrap, UTM strip, copy dedup | **Free (`MIT`)** |
-| **[AdScope Chrome Extension](https://tools.intellifin.org/adscope)** | Live `facebook.com/ads/library/*` DOM | Free 20-row CSV/JSON + Pro unlimited + batch MP4/IMG | **Free / `$29` one-time LTD** |
+| **[AdScope Chrome Extension](https://tools.intellifin.org/adscope)** | Live `facebook.com/ads/library/*` DOM | Free 20-row CSV/JSON + Pro (up to 500 ads/batch, unlimited runs) + batch MP4/IMG | **Free / `$29` one-time LTD** |
 | Legacy Ad Spy Suites | Hosted SaaS accounts | Ongoing monthly billing lock-in | `$49-$99/mo` |
 
 ## Usage (100% Offline CLI)
