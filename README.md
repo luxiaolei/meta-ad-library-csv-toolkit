@@ -1,6 +1,10 @@
 # Meta Ad Library CSV Toolkit (Offline Redirect Unwrapper & Dedup CLI)
 
-Don't want CLI setup? 1-click install on Chrome Web Store (first **20 ads free every sweep**, zero FB cookies): **[AdScope on Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf)** | **[Features & Pricing ($0 Free / $29 LTD)](https://tools.intellifin.org/adscope)**
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf"><img src="./assets/adscope_preview.png" alt="AdScope Chrome Web Store Extension" width="760" /></a>
+</p>
+
+Don't want CLI setup? 1-click install on Chrome Web Store (first **20 ads free every sweep**, zero FB cookies): **[Install AdScope on Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf)** | **[Features & `$29` Lifetime Deal](https://tools.intellifin.org/adscope)** | **[AdScope vs. $99/mo Spy Suites](https://notes.intellifin.org/alternatives/adscope-vs-adspy-foreplay/)**
 
 Test on the included Meta Ad Library CSV sample in 15 seconds (100% offline, zero dependencies):
 ```bash
