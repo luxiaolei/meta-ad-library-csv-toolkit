@@ -1,5 +1,7 @@
 # Meta Ad Library CSV Toolkit (Offline Redirect Unwrapper & Dedup CLI)
 
+> Prefer 1-click browser CSV/media export without a $59-$249/mo Foreplay subscription or credit-card trial? Free 20 ads/run on [Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf), or $29 one-time LTD (3 devices) at https://tools.intellifin.org/adscope
+
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf"><img src="./assets/adscope_preview.png" alt="AdScope Chrome Web Store Extension" width="760" /></a>
 </p>
